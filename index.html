@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>💸 Wallet Check</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<div class="container">
+
+<h1>💸 Wallet Check</h1>
+
+<p class="tagline">
+A quick reality check for your wallet.
+</p>
+
+<div class="balance-card">
+
+<p>Current Balance</p>
+
+<h2 id="balance">₹0</h2>
+
+</div>
+
+<div class="form-card">
+
+<input
+type="text"
+id="text"
+placeholder="What's this transaction for?"
+>
+
+<input
+type="number"
+id="amount"
+placeholder="Amount (+income / -expense)"
+>
+
+<button id="addBtn">
+Add Transaction
+</button>
+
+</div>
+
+<div class="history-card">
+
+<h3>Transaction History</h3>
+
+<ul id="list"></ul>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
